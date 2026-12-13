@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1f4d"/><stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f5f9"/><stop offset=".5" stop-color="#94a3b8"/><stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfdbfe"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .ti{font:800 22px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#fff}
+      .su{font:600 15px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#93c5fd}
+      .tx{font:500 14px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#cbd5e1}
+      .big{font:900 34px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#0b1a3a}
+      .c{animation:up 6s ease-in-out infinite}
+      @keyframes up{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .sh{animation:sh 4s ease-in-out infinite}
+      @keyframes sh{0%{transform:translateX(-380px)}60%,100%{transform:translateX(380px)}}
+      .rot{transform-box:fill-box;transform-origin:center;animation:rot 6s ease-in-out infinite}
+      @keyframes rot{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.15)}}
+    </style>
+    <clipPath id="c1"><rect width="360" height="260" rx="18"/></clipPath>
+  </defs>
+
+  <!-- Tarjeta 1 -->
+  <g transform="translate(20 20)"><g class="c">
+    <rect width="360" height="260" rx="18" fill="#1e3a8a" opacity=".4" transform="translate(8 10)"/>
+    <rect width="360" height="260" rx="18" fill="url(#card)" stroke="#3b82f6" stroke-width="1.5"/>
+    <g clip-path="url(#c1)"><rect class="sh" width="120" height="260" fill="url(#shine)" transform="skewX(-20)"/></g>
+    <g transform="translate(180 72)">
+      <g class="rot"><circle r="44" fill="url(#silver)" stroke="#e2e8f0" stroke-width="3"/>
+      <text class="big" y="12" text-anchor="middle">2.º</text></g>
+    </g>
+    <text class="ti" x="180" y="150" text-anchor="middle">HackFlow 2026</text>
+    <text class="su" x="180" y="174" text-anchor="middle">Universidad Politécnica del Perú</text>
+    <text class="tx" x="180" y="204" text-anchor="middle">Fraude por suplantación digital</text>
+    <text class="tx" x="180" y="226" text-anchor="middle">MVP completo en 3 días · Stack Team</text>
+  </g></g>
+
+  <!-- Tarjeta 2 -->
+  <g transform="translate(420 20)"><g class="c" style="animation-delay:-2s">
+    <rect width="360" height="260" rx="18" fill="#1e3a8a" opacity=".4" transform="translate(8 10)"/>
+    <rect width="360" height="260" rx="18" fill="url(#card)" stroke="#3b82f6" stroke-width="1.5"/>
+    <g clip-path="url(#c1)"><rect class="sh" style="animation-delay:-1.3s" width="120" height="260" fill="url(#shine)" transform="skewX(-20)"/></g>
+    <g transform="translate(180 72)">
+      <g class="rot" style="animation-delay:-2s"><circle r="44" fill="url(#blue)" stroke="#bfdbfe" stroke-width="3"/>
+      <text class="big" y="12" text-anchor="middle" style="fill:#fff;font-size:28px">TOP 13</text></g>
+    </g>
+    <text class="ti" x="180" y="150" text-anchor="middle">ConstruThon 2026</text>
+    <text class="su" x="180" y="174" text-anchor="middle">AECODE · Hackatón AEC + IA</text>
+    <text class="tx" x="180" y="204" text-anchor="middle">Finalista entre 135 equipos</text>
+    <text class="tx" x="180" y="226" text-anchor="middle">358 personas · 16 países · Kova</text>
+  </g></g>
+
+  <!-- Tarjeta 3 -->
+  <g transform="translate(820 20)"><g class="c" style="animation-delay:-4s">
+    <rect width="360" height="260" rx="18" fill="#1e3a8a" opacity=".4" transform="translate(8 10)"/>
+    <rect width="360" height="260" rx="18" fill="url(#card)" stroke="#3b82f6" stroke-width="1.5"/>
+    <g clip-path="url(#c1)"><rect class="sh" style="animation-delay:-2.6s" width="120" height="260" fill="url(#shine)" transform="skewX(-20)"/></g>
+    <g transform="translate(180 72)">
+      <path class="rot" style="animation-delay:-4s" d="M0 -46 L38 -32 L38 0 C38 24 20 40 0 48 C-20 40 -38 24 -38 0 L-38 -32 Z" fill="url(#blue)" stroke="#bfdbfe" stroke-width="3"/>
+      <path d="M-14 0 L-4 11 L16 -11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text class="ti" x="180" y="150" text-anchor="middle">Lead Cybersecurity</text>
+    <text class="su" x="180" y="174" text-anchor="middle">CertiProf · LCSPC™</text>
+    <text class="tx" x="180" y="204" text-anchor="middle">+ Especialización en Ciberseguridad</text>
+    <text class="tx" x="180" y="226" text-anchor="middle">IDAT · Intercorp</text>
+  </g></g>
+</svg>

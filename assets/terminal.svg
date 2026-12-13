@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="400" viewBox="0 0 520 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <style>
+      .m{font:500 14px Consolas,'Courier New',monospace;fill:#cbd5e1}
+      .p{fill:#60a5fa;font-weight:700}
+      .ok{fill:#22c55e;font-weight:700}
+      .h{fill:#93c5fd;font-weight:700}
+      .l{opacity:0;animation:show 14s infinite}
+      @keyframes show{0%{opacity:0}4%{opacity:1}92%{opacity:1}100%{opacity:0}}
+      .bar{transform-origin:left;transform:scaleX(0);animation:bar 14s infinite}
+      @keyframes bar{0%,8%{transform:scaleX(0)}30%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .float{animation:f 7s ease-in-out infinite}
+      @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    </style>
+  </defs>
+  <g class="float">
+    <rect x="10" y="10" width="500" height="375" rx="14" fill="#1e3a8a" opacity="0.35" transform="translate(8 8)"/>
+    <rect x="10" y="10" width="500" height="375" rx="14" fill="url(#bg)" stroke="#2563eb" stroke-width="1.5"/>
+    <rect x="10" y="10" width="500" height="34" rx="14" fill="#0f1b33"/>
+    <rect x="10" y="30" width="500" height="14" fill="#0f1b33"/>
+    <circle cx="32" cy="27" r="6" fill="#ef4444"/><circle cx="52" cy="27" r="6" fill="#f59e0b"/><circle cx="72" cy="27" r="6" fill="#22c55e"/>
+    <text x="260" y="32" text-anchor="middle" class="m" style="font-size:12px;fill:#64748b">christoper@upc: ~/security-scan</text>
+
+    <g transform="translate(28 72)">
+      <text class="m l" style="animation-delay:0s" y="0"><tspan class="p">$</tspan> ./scan --target christoper</text>
+      <text class="m l" style="animation-delay:.6s" y="26"><tspan class="h">[*]</tspan> Analizando perfil...</text>
+      <g class="l" style="animation-delay:.9s" transform="translate(0 38)">
+        <rect width="440" height="8" rx="4" fill="#1e293b"/>
+        <rect class="bar" style="animation-delay:.9s" width="440" height="8" rx="4" fill="#3b82f6"/>
+      </g>
+      <text class="m l" style="animation-delay:2.4s" y="78"><tspan class="ok">[✓]</tspan> Full Stack: .NET · Spring Boot · Vue · Angular</text>
+      <text class="m l" style="animation-delay:3.0s" y="104"><tspan class="ok">[✓]</tspan> Arquitectura: DDD · CQRS · REST APIs</text>
+      <text class="m l" style="animation-delay:3.6s" y="130"><tspan class="ok">[✓]</tspan> Seguridad: JWT · BCrypt · RBAC · 2FA</text>
+      <text class="m l" style="animation-delay:4.2s" y="156"><tspan class="ok">[✓]</tspan> Certificado: Lead Cybersecurity (LCSPC™)</text>
+      <text class="m l" style="animation-delay:4.8s" y="182"><tspan class="ok">[✓]</tspan> IA aplicada: Gemini · modelos con Python</text>
+      <text class="m l" style="animation-delay:5.4s" y="208"><tspan class="ok">[✓]</tspan> Negocio: banca y microfinanzas (BCP)</text>
+      <text class="m l" style="animation-delay:6.2s" y="242"><tspan class="h">[!]</tspan> Vulnerabilidades encontradas: <tspan class="ok">0</tspan></text>
+      <text class="m l" style="animation-delay:6.8s" y="268"><tspan class="h">[→]</tspan> Estado: <tspan class="p">disponible para prácticas</tspan></text>
+      <text class="m l" style="animation-delay:7.4s" y="300"><tspan class="p">$</tspan></text>
+      <rect class="caret" x="16" y="288" width="9" height="16" fill="#60a5fa"/>
+    </g>
+  </g>
+</svg>

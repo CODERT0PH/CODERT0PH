@@ -1,76 +1,67 @@
-<!-- ═══════════════════════ HEADER ═══════════════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:2563eb&height=200&section=header&text=CODERT0PH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Ciberseguridad%20%C2%B7%20Hackathons&descAlignY=60&descSize=18" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/CODERT0PH">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=60a5fa&center=true&vCenter=true&width=650&lines=Hola+%F0%9F%91%8B+soy+Christoper+Rivas;Construyo+software+seguro+desde+el+dise%C3%B1o+%F0%9F%9B%A1%EF%B8%8F;Full+Stack+%7C+.NET+%C2%B7+Spring+Boot+%C2%B7+Vue+%C2%B7+Angular;2.%C2%BA+lugar+HackFlow+2026+%F0%9F%A5%88;Finalista+ConstruThon+2026+%F0%9F%8F%97%EF%B8%8F" alt="Typing SVG" />
-  </a>
-</p>
+<img src="./assets/banner.svg" width="100%" alt="Christoper Rivas — Full Stack Developer · Ciberseguridad · IA"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/christoper-rivas-castillo/"><img src="https://img.shields.io/badge/LinkedIn-Christoper%20Rivas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@CODERTOPH"><img src="https://img.shields.io/badge/YouTube-CODERTOPH-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://www.instagram.com/codertoph/"><img src="https://img.shields.io/badge/Instagram-@codertoph-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:c0dert0ph@gmail.com"><img src="https://img.shields.io/badge/Email-c0dert0ph@gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CODERT0PH&label=Visitas%20al%20perfil&color=2563eb&style=flat-square" alt="Profile views"/>
-</p>
+<a href="https://www.linkedin.com/in/christoper-rivas-castillo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:c0dert0ph@gmail.com?subject=Oportunidad%20de%20pr%C3%A1cticas"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.youtube.com/@CODERTOPH"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://www.instagram.com/codertoph/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://ct-126-kova.vercel.app"><img src="https://img.shields.io/badge/Demo_Kova-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
----
+</div>
 
 ## 👨🏻‍💻 Sobre mí
 
+<table>
+<tr>
+<td width="52%" valign="top">
+
 ```ts
 const christoper = {
-  rol: "Estudiante de Ingeniería de Software · 7.º ciclo",
-  universidad: "Universidad Peruana de Ciencias Aplicadas (UPC)",
+  rol:       "Ing. de Software @ UPC",
+  ciclo:     "7.º ciclo",
   ubicacion: "Lima, Perú 🇵🇪",
-  enfoque: ["Desarrollo Full Stack", "Seguridad de aplicaciones", "IA aplicada"],
-  arquitectura: ["DDD", "CQRS", "REST APIs", "Bounded Contexts"],
-  certificaciones: ["Lead Cybersecurity Professional (LCSPC™)", "Scrum Fundamentals (SFC™)"],
-  antesDeProgramar: "Banca y microfinanzas (BCP · Caja Arequipa) 💼",
-  buscando: "Prácticas preprofesionales en desarrollo o ciberseguridad 🚀",
+  busca:     "Prácticas preprofesionales",
+
+  construyendo: [
+    "MISTHY · seguridad ciudadana",
+    "SAMY · asistente personal con IA",
+  ],
+
+  stack: {
+    frontend: ["Vue", "Nuxt", "Angular", "Next.js"],
+    backend:  [".NET", "Spring Boot", "NestJS"],
+    datos:    ["MySQL", "PostgreSQL", "SQL Server"],
+  },
+
+  seguridad: ["JWT", "BCrypt", "RBAC", "2FA", "NIST CSF"],
+  arquitectura: ["DDD", "CQRS", "Bounded Contexts"],
+  antes: "Banca y microfinanzas · BCP · Caja Arequipa",
 };
 ```
 
-- 🛡️ Construyo aplicaciones **seguras desde el diseño**: JWT, BCrypt, control de acceso por rol, rate limiting.
-- 🏗️ Me apasiona la **arquitectura limpia**: Domain-Driven Design, CQRS y monolitos modulares.
-- 🏦 Vengo del mundo financiero, así que **entiendo el negocio antes de escribir código**.
-- 🎥 En mi tiempo libre creo contenido de tecnología en **YouTube** y juego videojuegos 🎮.
+> *"El software seguro no se parcha al final: se diseña desde el inicio."*
 
----
+</td>
+<td width="48%" valign="middle" align="center">
+
+<img src="./assets/terminal.svg" width="100%" alt="Terminal animada: escaneo del perfil de Christoper"/>
+
+</td>
+</tr>
+</table>
 
 ## 🏆 Logros
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🥈</h3>
-      <b>2.º lugar · HackFlow 2026</b><br/>
-      <sub>Universidad Politécnica del Perú</sub><br/>
-      <sub>Reto de seguridad ciudadana: fraude por suplantación digital. MVP en 3 días.</sub><br/><br/>
-      <a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/Ver%20equipo-Stack%20Team-2563eb?style=flat-square&logo=github"/></a>
-    </td>
-    <td align="center" width="33%">
-      <h3>🏗️</h3>
-      <b>Finalista · ConstruThon 2026</b><br/>
-      <sub>AECODE · Hackatón AEC + IA</sub><br/>
-      <sub>Top 13 de 135 equipos · 358 personas de 16 países.</sub><br/><br/>
-      <a href="https://ct-126-kova.vercel.app"><img src="https://img.shields.io/badge/Probar-Kova-000000?style=flat-square&logo=vercel"/></a>
-    </td>
-    <td align="center" width="33%">
-      <h3>🏔️</h3>
-      <b>Hackathon IA PUCP 2026</b><br/>
-      <sub>Equipo Novatech</sub><br/>
-      <sub>Downscaling climático con redes neuronales para rutas de montaña.</sub><br/><br/>
-      <a href="https://github.com/Hackathon-IA-PUCP-2026/MVP-NAVI"><img src="https://img.shields.io/badge/Ver%20repo-NAVI-2563eb?style=flat-square&logo=github"/></a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+<img src="./assets/logros.svg" width="100%" alt="2.º lugar HackFlow 2026 · Finalista ConstruThon 2026 · Lead Cybersecurity Professional"/>
+
+<a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/HackFlow-Stack_Team-2563EB?style=flat-square&logo=github"/></a>
+<a href="https://ct-126-kova.vercel.app"><img src="https://img.shields.io/badge/ConstruThon-Probar_Kova-000000?style=flat-square&logo=vercel"/></a>
+<a href="https://github.com/Hackathon-IA-PUCP-2026/MVP-NAVI"><img src="https://img.shields.io/badge/Hackathon_IA_PUCP_2026-NAVI-1D4ED8?style=flat-square&logo=github"/></a>
+</div>
 
 ---
 
@@ -178,14 +169,21 @@ const christoper = {
 
 ## 📜 Certificaciones
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CertiProf-Lead%20Cybersecurity%20Professional%20(LCSPC™)-1E40AF?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IDAT%20·%20Intercorp-Gesti%C3%B3n%20de%20Riesgos%20y%20Cumplimiento%20en%20Ciberseguridad-1E3A8A?style=for-the-badge&logo=shield&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/University%20of%20Michigan-Python%20for%20Everybody-00274C?style=for-the-badge&logo=python&logoColor=FFCB05"/>
-  <img src="https://img.shields.io/badge/Johns%20Hopkins-HTML,%20CSS%20%26%20JavaScript-002D72?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/SCRUMstudy-Scrum%20Fundamentals%20(SFC™)-1D4ED8?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
-</p>
+<div align="center">
+
+| 📜 Certificación | 🏛️ Institución | 📅 Fecha |
+|---|---|---|
+| **Lead Cybersecurity Professional (LCSPC™)** | CertiProf | Dic 2026 |
+| **Especialización en Seguridad Informática y Ciberseguridad** | IDAT · Intercorp | Mar – Sep 2026 |
+| **Gestión de Riesgos y Cumplimiento en Ciberseguridad** | IDAT · Intercorp | Sep 2026 |
+| **Python for Everybody (especialización)** | University of Michigan · Coursera | Nov 2026 |
+| **Gestión de Bases de Datos con SQL · Power BI · Excel Avanzado** | Zegel | Sep 2026 |
+| **HTML, CSS and JavaScript for Web Developers** | Johns Hopkins University | Oct 2025 |
+| **Negotiation, Mediation and Conflict Resolution** | ESSEC Business School | Nov 2025 |
+| **Introduction to Cybersecurity** | Cisco Networking Academy | Jul 2024 |
+| **Scrum Fundamentals Certified (SFC™)** | SCRUMstudy | Sep 2024 |
+
+</div>
 
 ---
 
@@ -223,5 +221,5 @@ const christoper = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0d1117&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0d1117&height=120&section=footer&text=Gracias%20por%20visitar!&fontSize=22&fontColor=ffffff&fontAlignY=70&animation=twinkling" width="100%"/>
 </p>

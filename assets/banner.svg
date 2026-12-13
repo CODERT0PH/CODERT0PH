@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0b1a3a"/>
+      <stop offset="1" stop-color="#0a2a6b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-1;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="faceTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="faceL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="faceR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0f1f4d"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="400" rx="22"/></clipPath>
+    <style>
+      .t1{font:800 64px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1px}
+      .t2{font:600 22px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#bfdbfe}
+      .mono{font:600 18px Consolas,'Courier New',monospace}
+      .tag{font:700 15px Consolas,'Courier New',monospace;fill:#60a5fa;letter-spacing:4px}
+      .float{animation:float 6s ease-in-out infinite}
+      .float2{animation:float 6s ease-in-out infinite;animation-delay:-3s}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+      .spin{transform-origin:930px 205px;animation:spin 18s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .grid{animation:grid 2.4s linear infinite}
+      @keyframes grid{from{transform:translateY(0)}to{transform:translateY(40px)}}
+      .tw{animation:tw 3s ease-in-out infinite}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+      .scan{animation:scan 4s linear infinite}
+      @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(440px)}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .type{clip-path:inset(0 100% 0 0);animation:type 9s steps(46) infinite}
+      @keyframes type{0%{clip-path:inset(0 100% 0 0)}45%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+      .pulse{transform-origin:930px 205px;animation:pulse 3s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.9;transform:scale(1.06)}}
+      .glitch{animation:glitch 6s infinite}
+      @keyframes glitch{0%,92%,100%{transform:translate(0)}93%{transform:translate(-3px,1px)}95%{transform:translate(3px,-1px)}97%{transform:translate(-1px,0)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#glow)"/>
+
+    <!-- Piso 3D en perspectiva -->
+    <g opacity="0.35" stroke="#3b82f6" stroke-width="1">
+      <g class="grid">
+        <path d="M0 250H1200M0 290H1200M0 330H1200M0 370H1200M0 410H1200M0 210H1200" />
+      </g>
+      <path d="M600 200L-400 400M600 200L-100 400M600 200L200 400M600 200L450 400M600 200L750 400M600 200L1000 400M600 200L1300 400M600 200L1600 400"/>
+    </g>
+    
+
+    <!-- Estrellas -->
+    <g fill="#bfdbfe">
+      <circle class="tw" cx="80" cy="40" r="1.6"/>
+      <circle class="tw" cx="210" cy="90" r="1.2" style="animation-delay:-1s"/>
+      <circle class="tw" cx="400" cy="30" r="1.8" style="animation-delay:-2s"/>
+      <circle class="tw" cx="560" cy="70" r="1.2" style="animation-delay:-.5s"/>
+      <circle class="tw" cx="690" cy="25" r="1.5" style="animation-delay:-1.5s"/>
+      <circle class="tw" cx="1120" cy="60" r="1.6" style="animation-delay:-2.5s"/>
+      <circle class="tw" cx="1060" cy="150" r="1.2" style="animation-delay:-.8s"/>
+      <circle class="tw" cx="760" cy="120" r="1.1" style="animation-delay:-1.8s"/>
+    </g>
+
+    <!-- Anillo orbital -->
+    <g class="spin" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.6">
+      <ellipse cx="930" cy="205" rx="175" ry="175"/>
+    </g>
+    <circle class="pulse" cx="930" cy="205" r="125" fill="none" stroke="#3b82f6" stroke-width="2"/>
+
+    <!-- Cubo isométrico 3D con escudo -->
+    <g class="float">
+      <polygon points="930,95 1030,152 930,209 830,152" fill="url(#faceTop)"/>
+      <polygon points="830,152 930,209 930,325 830,268" fill="url(#faceL)"/>
+      <polygon points="1030,152 930,209 930,325 1030,268" fill="url(#faceR)"/>
+      <path d="M930 95L1030 152L930 209L830 152Z M930 209V325" fill="none" stroke="#bfdbfe" stroke-opacity="0.6" stroke-width="1.5"/>
+      <!-- escudo sobre la cara izquierda -->
+      <g transform="translate(880 235) skewY(30)">
+        <path d="M0 -38 L28 -28 L28 -2 C28 18 14 30 0 38 C-14 30 -28 18 -28 -2 L-28 -28 Z" fill="#0b1a3a" stroke="#93c5fd" stroke-width="2.5"/>
+        <path d="M-12 0 L-3 10 L14 -10" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- código sobre la cara derecha -->
+      <g transform="translate(980 240) skewY(-30)" fill="#93c5fd" class="mono" style="font-size:28px;font-weight:800">
+        <text x="-26" y="10">&lt;/&gt;</text>
+      </g>
+    </g>
+
+    <!-- Mini cubos flotantes -->
+    <g class="float2" opacity="0.9">
+      <polygon points="1110,250 1135,264 1110,278 1085,264" fill="#93c5fd"/>
+      <polygon points="1085,264 1110,278 1110,306 1085,292" fill="#2563eb"/>
+      <polygon points="1135,264 1110,278 1110,306 1135,292" fill="#1e3a8a"/>
+    </g>
+    <g class="float" opacity="0.8">
+      <polygon points="760,300 780,311 760,322 740,311" fill="#93c5fd"/>
+      <polygon points="740,311 760,322 760,344 740,333" fill="#2563eb"/>
+      <polygon points="780,311 760,322 760,344 780,333" fill="#1e3a8a"/>
+    </g>
+
+    <!-- Texto -->
+    <text class="tag" x="70" y="105">&gt; CODERT0PH</text>
+    <g class="glitch">
+      <text class="t1" x="66" y="175" fill="url(#title)">Christoper Rivas</text>
+    </g>
+    <text class="t2" x="70" y="215">Full Stack Developer · Ciberseguridad · IA aplicada</text>
+
+    <g transform="translate(70 250)">
+      <rect width="560" height="46" rx="10" fill="#020617" fill-opacity="0.75" stroke="#1d4ed8"/>
+      <circle cx="20" cy="23" r="5" fill="#ef4444"/><circle cx="38" cy="23" r="5" fill="#f59e0b"/><circle cx="56" cy="23" r="5" fill="#22c55e"/>
+      <g class="type">
+        <text class="mono" x="78" y="29" fill="#e2e8f0"><tspan fill="#60a5fa">$</tspan> construyendo software seguro desde el diseño</text>
+      </g>
+      <rect class="caret" x="540" y="14" width="9" height="20" fill="#60a5fa"/>
+    </g>
+
+    <g transform="translate(70 326)" class="mono" style="font-size:15px">
+      <rect width="180" height="34" rx="17" fill="#1e3a8a" fill-opacity="0.6" stroke="#3b82f6"/>
+      <text x="90" y="22" text-anchor="middle" fill="#dbeafe">🥈 HackFlow 2026</text>
+      <rect x="192" width="250" height="34" rx="17" fill="#1e3a8a" fill-opacity="0.6" stroke="#3b82f6"/>
+      <text x="317" y="22" text-anchor="middle" fill="#dbeafe">🏗️ Finalista ConstruThon</text>
+      <rect x="454" width="210" height="34" rx="17" fill="#1e3a8a" fill-opacity="0.6" stroke="#3b82f6"/>
+      <text x="559" y="22" text-anchor="middle" fill="#dbeafe">🛡️ LCSPC™ CertiProf</text>
+    </g>
+
+    <!-- Línea de escaneo -->
+    <rect class="scan" width="1200" height="40" fill="#60a5fa" opacity="0.05"/>
+    <rect width="1200" height="400" rx="22" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+</svg>
