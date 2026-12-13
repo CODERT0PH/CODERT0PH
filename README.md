@@ -1,11 +1,11 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4c1d95,100:7c3aed&height=200&section=header&text=CODERT0PH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Ciberseguridad%20%C2%B7%20Hackathons&descAlignY=60&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:2563eb&height=200&section=header&text=CODERT0PH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20Ciberseguridad%20%C2%B7%20Hackathons&descAlignY=60&descSize=18" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/CODERT0PH">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Hola+%F0%9F%91%8B+soy+Christoper+Rivas;Construyo+software+seguro+desde+el+dise%C3%B1o+%F0%9F%9B%A1%EF%B8%8F;Full+Stack+%7C+.NET+%C2%B7+Spring+Boot+%C2%B7+Vue+%C2%B7+Angular;2.%C2%BA+lugar+HackFlow+2026+%F0%9F%A5%88;Finalista+ConstruThon+2026+%F0%9F%8F%97%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=60a5fa&center=true&vCenter=true&width=650&lines=Hola+%F0%9F%91%8B+soy+Christoper+Rivas;Construyo+software+seguro+desde+el+dise%C3%B1o+%F0%9F%9B%A1%EF%B8%8F;Full+Stack+%7C+.NET+%C2%B7+Spring+Boot+%C2%B7+Vue+%C2%B7+Angular;2.%C2%BA+lugar+HackFlow+2026+%F0%9F%A5%88;Finalista+ConstruThon+2026+%F0%9F%8F%97%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,11 +13,11 @@
   <a href="https://www.linkedin.com/in/christoper-rivas-castillo/"><img src="https://img.shields.io/badge/LinkedIn-Christoper%20Rivas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://www.youtube.com/@CODERTOPH"><img src="https://img.shields.io/badge/YouTube-CODERTOPH-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="https://www.instagram.com/codertoph/"><img src="https://img.shields.io/badge/Instagram-@codertoph-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:c0dert0ph@gmail.com"><img src="https://img.shields.io/badge/Email-c0dert0ph@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:c0dert0ph@gmail.com"><img src="https://img.shields.io/badge/Email-c0dert0ph@gmail.com-2563eb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CODERT0PH&label=Visitas%20al%20perfil&color=7c3aed&style=flat-square" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=CODERT0PH&label=Visitas%20al%20perfil&color=2563eb&style=flat-square" alt="Profile views"/>
 </p>
 
 ---
@@ -53,7 +53,7 @@ const christoper = {
       <b>2.º lugar · HackFlow 2026</b><br/>
       <sub>Universidad Politécnica del Perú</sub><br/>
       <sub>Reto de seguridad ciudadana: fraude por suplantación digital. MVP en 3 días.</sub><br/><br/>
-      <a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/Ver%20equipo-Stack%20Team-7C3AED?style=flat-square&logo=github"/></a>
+      <a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/Ver%20equipo-Stack%20Team-2563eb?style=flat-square&logo=github"/></a>
     </td>
     <td align="center" width="33%">
       <h3>🏗️</h3>
@@ -67,7 +67,7 @@ const christoper = {
       <b>Hackathon IA PUCP 2026</b><br/>
       <sub>Equipo Novatech</sub><br/>
       <sub>Downscaling climático con redes neuronales para rutas de montaña.</sub><br/><br/>
-      <a href="https://github.com/Hackathon-IA-PUCP-2026/MVP-NAVI"><img src="https://img.shields.io/badge/Ver%20repo-NAVI-7C3AED?style=flat-square&logo=github"/></a>
+      <a href="https://github.com/Hackathon-IA-PUCP-2026/MVP-NAVI"><img src="https://img.shields.io/badge/Ver%20repo-NAVI-2563eb?style=flat-square&logo=github"/></a>
     </td>
   </tr>
 </table>
@@ -179,12 +179,12 @@ const christoper = {
 ## 📜 Certificaciones
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CertiProf-Lead%20Cybersecurity%20Professional%20(LCSPC™)-0F766E?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CertiProf-Lead%20Cybersecurity%20Professional%20(LCSPC™)-1E40AF?style=for-the-badge&logo=letsencrypt&logoColor=white"/>
   <img src="https://img.shields.io/badge/IDAT%20·%20Intercorp-Gesti%C3%B3n%20de%20Riesgos%20y%20Cumplimiento%20en%20Ciberseguridad-1E3A8A?style=for-the-badge&logo=shield&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
   <img src="https://img.shields.io/badge/University%20of%20Michigan-Python%20for%20Everybody-00274C?style=for-the-badge&logo=python&logoColor=FFCB05"/>
   <img src="https://img.shields.io/badge/Johns%20Hopkins-HTML,%20CSS%20%26%20JavaScript-002D72?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/SCRUMstudy-Scrum%20Fundamentals%20(SFC™)-6D28D9?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SCRUMstudy-Scrum%20Fundamentals%20(SFC™)-1D4ED8?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
 </p>
 
 ---
@@ -192,16 +192,16 @@ const christoper = {
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=CODERT0PH&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=a78bfa&icon_color=7c3aed"/>
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=CODERT0PH&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=a78bfa"/>
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=CODERT0PH&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=60a5fa&icon_color=2563eb"/>
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=CODERT0PH&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=60a5fa"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CODERT0PH&theme=tokyonight&hide_border=true&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" />
+  <img src="https://streak-stats.demolab.com?user=CODERT0PH&theme=tokyonight&hide_border=true&ring=2563eb&fire=60a5fa&currStreakLabel=60a5fa" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CODERT0PH&theme=tokyo-night&hide_border=true&color=a78bfa&line=7c3aed&point=ffffff&area=true" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CODERT0PH&theme=tokyo-night&hide_border=true&color=60a5fa&line=2563eb&point=ffffff&area=true" />
 </p>
 
 ---
@@ -209,10 +209,10 @@ const christoper = {
 ## 🤝 Organizaciones donde construyo
 
 <p align="center">
-  <a href="https://github.com/AGROFLET"><img src="https://img.shields.io/badge/AGROFLET-Aplicaciones%20Web-2EA043?style=for-the-badge&logo=github"/></a>
-  <a href="https://github.com/Desarrollo-Open-Source-grupo-5"><img src="https://img.shields.io/badge/LoadMatch-Open%20Source-F97316?style=for-the-badge&logo=github"/></a>
-  <a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/HackFlow%202026-Stack%20Team-7C3AED?style=for-the-badge&logo=github"/></a>
-  <a href="https://github.com/Hackathon-IA-PUCP-2026"><img src="https://img.shields.io/badge/Hackathon%20IA%20PUCP-Novatech-B4552F?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/AGROFLET"><img src="https://img.shields.io/badge/AGROFLET-Aplicaciones%20Web-1D4ED8?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/Desarrollo-Open-Source-grupo-5"><img src="https://img.shields.io/badge/LoadMatch-Open%20Source-0284C7?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/HackFlow-2026-AI-MVP"><img src="https://img.shields.io/badge/HackFlow%202026-Stack%20Team-2563eb?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/Hackathon-IA-PUCP-2026"><img src="https://img.shields.io/badge/Hackathon%20IA%20PUCP-Novatech-0369A1?style=for-the-badge&logo=github"/></a>
 </p>
 
 ---
@@ -223,5 +223,5 @@ const christoper = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0d1117&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0d1117&height=120&section=footer" width="100%"/>
 </p>
